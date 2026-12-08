@@ -14,7 +14,6 @@ The project has a **FastAPI backend** and a **React + Vite frontend**. It uses L
 
 ## Run locally on Windows
 
-<<<<<<< HEAD
 Run the commands from the repository root in **two separate PowerShell terminals**. Python 3.11 is recommended for the backend.
 =======
 | Capability | How |
@@ -29,7 +28,6 @@ Run the commands from the repository root in **two separate PowerShell terminals
 
 ### 1. Install backend dependencies
 
-<<<<<<< HEAD
 If the project environment already exists:
 =======
 ## 🏗️ Architecture
