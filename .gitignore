@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.backend-env/
+/frontend/node_modules/
+/frontend/dist/
+/frontend/shots/
+/frontend/tsconfig.tsbuildinfo
+/data/chroma_db/
+/data/checkpoints/
+/data/*
+!/data/uploads/
+/data/uploads/*
+!/data/uploads/.gitkeep
+.env
+.env.local
+.env.*.local
